@@ -19,3 +19,14 @@ Currently working on healthcare and portfolio projects.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+
+## 🚀 Featured Project: Zakii Medical (MedBot AI)
+
+A medical web app that predicts conditions from symptoms, books appointments and generates PDF reports.
+
+- **Stack:** Flask, MySQL (XAMPP), HTML, JavaScript
+- **Features:** symptom prediction, appointment booking, PDF report export
+- **Repo:** [zakii-medical](https://github.com/mohamedzaki-A/zakii-medical)
+
+![Zakii Medical screenshot](screenshot.png)
