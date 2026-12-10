@@ -29,4 +29,4 @@ A medical web app that predicts conditions from symptoms, books appointments and
 - **Features:** symptom prediction, appointment booking, PDF report export
 - **Repo:** [zakii-medical](https://github.com/mohamedzaki-A/zakii-medical)
 
-![Zakii Medical screenshot](screenshot.png)
+<img src="dashboard.png" alt="MedBot AI Admin Dashboard" width="700">
